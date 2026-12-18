@@ -16,6 +16,7 @@ HP2FrameFix fixes the game's uneven timing so a steady 60 fps no longer judders,
 - [Files the mod creates](#files-the-mod-creates)
 - [Troubleshooting](#troubleshooting)
 - [Building from source](#building-from-source)
+- [How HP2FrameFix is made](#how-hp2framefix-is-made)
 - [Credits](#credits)
 - [License](#license)
 
@@ -148,6 +149,10 @@ The source is `HP2FrameFix.cpp` and the files under `src/`: one `.cpp` for each 
 i686-w64-mingw32-g++ -std=c++17 -O2 -shared -s -static-libgcc -static-libstdc++ \
   -o HP2FrameFix.asi HP2FrameFix.cpp src/*.cpp -lwinmm -luser32
 ```
+
+## How HP2FrameFix is made
+
+HP2FrameFix is built with AI assistance for reverse engineering the game's executable and writing a good part of the code. I direct the changes, review them and test them in the actual game on Windows and Wine, with EXE checks, logging and crash diagnostics.
 
 ## Credits
 
